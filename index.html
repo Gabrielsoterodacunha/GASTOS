@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Controle de Cartões - Gabriel Sotero</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>💳 Controle de Cartões</h1>
+    <div class="dia-container">
+      <label for="dia">Selecionar Dia:</label>
+      <select id="dia">
+        <option value="5">Dia 5</option>
+        <option value="20">Dia 20</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="campos">
+      <h2>Valores dos 10 Cartões</h2>
+
+      <div class="inputs">
+        <input type="text" id="c1" placeholder="Cartão 1">
+        <input type="text" id="c2" placeholder="Cartão 2">
+        <input type="text" id="c3" placeholder="Cartão 3">
+        <input type="text" id="c4" placeholder="Cartão 4">
+        <input type="text" id="c5" placeholder="Cartão 5">
+        <input type="text" id="c6" placeholder="Cartão 6">
+        <input type="text" id="c7" placeholder="Cartão 7">
+        <input type="text" id="c8" placeholder="Cartão 8">
+        <input type="text" id="c9" placeholder="Cartão 9">
+        <input type="text" id="c10" placeholder="Cartão 10">
+      </div>
+
+      <div class="botoes">
+        <button id="calcular">Calcular Total</button>
+        <button id="salvarLocal">Salvar (Local)</button>
+        <button id="limpar">Limpar este dia</button>
+        <button id="limparTudo">Limpar tudo</button>
+        <button id="exportCsv">Exportar CSV</button>
+        <button id="novoMes">Novo mês</button>
+      </div>
+    </section>
+
+    <aside class="resultado">
+      <h3>Resumo do Dia <span id="diaEscolhido">5</span></h3>
+      <p><strong>Total a pagar:</strong></p>
+      <h1 id="total">R$ 0,00</h1>
+
+      <div class="info-pequena">
+        <p>Dados guardados localmente por dia. Cada dia (ex: 5 e 20) tem seus próprios 10 valores.</p>
+      </div>
+    </aside>
+  </main>
+
+  <section class="grafico">
+    <h3>Gráfico dos Cartões</h3>
+    <canvas id="grafico"></canvas>
+  </section>
+</body>
+</html>

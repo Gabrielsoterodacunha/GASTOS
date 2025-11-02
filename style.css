@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f10;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #1f1f22;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+h1 { margin: 0; font-size: 1.3rem; }
+.dia-container { display:flex; align-items:center; gap:10px; }
+.dia-container select { padding:8px; border-radius:8px; border:none; background:#202225; color:#fff }
+
+/* Main */
+main { display:flex; flex-wrap:wrap; padding:20px; gap:20px; }
+
+/* Campos */
+.campos {
+  flex: 1; min-width: 280px; background-color: #18181b;
+  padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+.inputs { display:grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap:10px; margin-bottom:15px; }
+input {
+  padding:10px; border-radius:10px; border:none; background:#202225; color:#fff; text-align:center; font-size:1rem;
+}
+
+/* Botoes */
+.botoes { display:flex; gap:8px; margin-top:6px; flex-wrap:wrap; }
+button {
+  background-color:#2563eb; color:#fff; border:none; padding:10px 12px; border-radius:8px; cursor:pointer; font-weight:600;
+  transition: transform .12s ease, opacity .12s ease;
+}
+button:hover { transform: translateY(-2px); opacity:0.95; }
+
+button#salvarLocal { background-color:#10b981; } /* verde */
+button#limpar { background-color:#ef4444; } /* vermelho */
+button#limparTudo { background-color:#b91c1c; } /* vermelho escuro */
+button#exportCsv { background-color:#f59e0b; } /* laranja */
+button#novoMes { background-color:#7c3aed; } /* roxo */
+
+/* Painel direito */
+.resultado {
+  flex:0.4; min-width:250px; background:#18181b; padding:20px; border-radius:10px; text-align:center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+.resultado h1 { color:#22c55e; font-size:2rem; }
+.info-pequena { margin-top:12px; font-size:0.85rem; color:#cfcfcf; }
+
+/* Grafico */
+.grafico { margin:20px; background:#18181b; padding:20px; border-radius:10px; box-shadow: 0 0 10px rgba(0,0,0,0.4); }
+.grafico h3 { margin-top:0; text-align:center; }
+
+/* Responsivo */
+@media (max-width:900px){
+  main { flex-direction:column; }
+  .resultado { order:2 }
+  .campos { order:1 }
+  button { flex: 1 1 45%; }
+}
